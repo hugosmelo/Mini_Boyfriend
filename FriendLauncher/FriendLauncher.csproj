@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7A6F9902-33F9-4C6D-B77C-4D354D6F1B93}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>FriendLauncher</RootNamespace>
+    <AssemblyName>FriendLauncher</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\bin\$(Configuration)\Friend.exe">
+      <LogicalName>FriendPayload.Friend.exe</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\lines.txt">
+      <LogicalName>FriendPayload.lines.txt</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\standing.png">
+      <LogicalName>FriendPayload.img.standing.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\smiling.png">
+      <LogicalName>FriendPayload.img.smiling.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\talking.png">
+      <LogicalName>FriendPayload.img.talking.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\pickup.png">
+      <LogicalName>FriendPayload.img.pickup.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\farting.png">
+      <LogicalName>FriendPayload.img.farting.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\loving.png">
+      <LogicalName>FriendPayload.img.loving.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\movie.png">
+      <LogicalName>FriendPayload.img.movie.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\walking1.png">
+      <LogicalName>FriendPayload.img.walking1.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\walking2.png">
+      <LogicalName>FriendPayload.img.walking2.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\walking3.png">
+      <LogicalName>FriendPayload.img.walking3.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\bin\$(Configuration)\img\walking4.png">
+      <LogicalName>FriendPayload.img.walking4.png</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Friend.csproj">
+      <Project>{20D2DDCE-9849-4823-A043-7D0804518C36}</Project>
+      <Name>Friend</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,68 @@
+<Window x:Class="Friend.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Friend Avatar"
+        Width="360"
+        Height="410"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        Focusable="False"
+        SnapsToDevicePixels="True"
+        UseLayoutRounding="True">
+    <Grid x:Name="RootGrid" SnapsToDevicePixels="True" UseLayoutRounding="True">
+        <Grid x:Name="BubbleContainer"
+              Margin="8,0,8,130"
+              MaxWidth="310"
+              HorizontalAlignment="Right"
+              VerticalAlignment="Bottom"
+              Opacity="0"
+              Visibility="Collapsed">
+            <Grid.Effect>
+                <DropShadowEffect Color="#553A2630" BlurRadius="8" ShadowDepth="2" />
+            </Grid.Effect>
+            <Border x:Name="BubbleBorder"
+                    Margin="0,0,0,12"
+                    Padding="8,5"
+                    MinWidth="70"
+                    MaxWidth="310"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Top"
+                    Background="#FFFFFBF7"
+                    BorderBrush="#FFF0A9B9"
+                    BorderThickness="2"
+                    CornerRadius="18">
+                <TextBlock x:Name="BubbleText"
+                           FontFamily="Comic Sans MS"
+                           FontSize="14"
+                           Foreground="#FF493748"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap"
+                           VerticalAlignment="Center" />
+            </Border>
+            <Path Width="24"
+                  Height="12"
+                  Margin="0,0,43,0"
+                  HorizontalAlignment="Right"
+                  VerticalAlignment="Bottom"
+                  Fill="#FFFFFBF7"
+                  Stroke="#FFF0A9B9"
+                  StrokeThickness="2"
+                  Data="M 0,0 L 12,12 L 24,0 Z" />
+        </Grid>
+
+        <Image x:Name="AvatarImage"
+               Width="110"
+               Height="146"
+               Margin="0,0,8,4"
+               HorizontalAlignment="Right"
+               VerticalAlignment="Bottom"
+               Stretch="Uniform"
+               SnapsToDevicePixels="True"
+               RenderOptions.BitmapScalingMode="NearestNeighbor" />
+    </Grid>
+</Window>
