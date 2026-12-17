@@ -774,7 +774,7 @@ namespace Friend
                         string[] videoTitleHints =
                         {
                             "youtube", "netflix", "prime video", "disney+", "twitch",
-                            "vimeo", "crunchyroll", "hulu", "max", "rtp play"
+                            "vimeo", "crunchyroll", "hulu", "max", "rtp play", "hdtodayz"
                         };
 
                         foreach (string hint in videoTitleHints)
